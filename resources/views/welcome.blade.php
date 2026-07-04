@@ -8,7 +8,7 @@
 </head>
 <body class="bg-slate-900 text-slate-100 min-h-screen flex items-center justify-center p-6">
     <div class="max-w-xl w-full bg-slate-800 p-8 rounded-2xl shadow-xl border border-slate-700">
-        <h1 class="text-3xl font-extrabold text-center text-amber-400 mb-6">iRent - Simulasi Sewa iPhone</h1>
+        <h1 class="text-3xl font-extrabold text-center text-amber-400 mb-6">iRent - Dashboard Sewa iPhone</h1>
 
         <form action="/" method="GET" class="space-y-4">
             <div>
